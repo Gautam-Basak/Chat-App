@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: chatapp
+  jackson:
+    serialization:
+      fail-on-empty-beans: false
+    deserialization:
+      fail-on-unknown-properties: false
